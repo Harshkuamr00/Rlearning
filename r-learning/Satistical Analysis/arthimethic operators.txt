@@ -1,0 +1,79 @@
+arthimethic operators:
+not following board mass calcutions in r it prefer the order how they written
+
+
+addition
+substraction
+multiplication
+division
+remainder/modules
+exponents
+
+////////////////////
+order of operations:
+()
+^
+* or / left to right
+add and sub 
+
+////////////////////
+Rational Logical Operators:
+
+<
+>
+<=
+>=
+=
+
+
+concept 2
+r is very compatitable language where u visualize , performe statical operation as well as u can manipulate the data 
+
+manipute the data keywords or functions
+
+1.Read 
+read.csv("path here")
+2.show data
+call the variable like that : x
+3.see the top values
+head(variable)
+4.view in table form
+view(variable)
+5.to specify the datasets values
+variable[variable&column_name=="specify value" & variable == condition]
+
+where & is used to add which attribute and column
+
+print formatting:
+print(variable)
+
+
+note : R uses the past() and past0() functions to format strings and variables together for printing in a few different ways
+
+examples u see in r file
+
+paste() is used to concatenate string together like "hell0" "there" -> hello there with space , it has default separator " ".
+
+you also specify the separator by using "sep" argument.
+
+
+paste0() is used to concatenate string
+it doesn't have a default separator, join together without space.
+
+note : both functions convert their argument to character strings before combining.
+
+
+
+By using operators you can create integer sequences 
+
+Data types / objects
+R has basic or "atomic" classes of objects
+1. character
+2. integer
+3. complex
+4. logical(true/false)
+5. numeric(real number)
+
+basic type of R object is a vector 
+empty vector can be created with vector() function . a vector can cantain objects of same type of class.
+example list is a vector which can be cantain object of different classes.

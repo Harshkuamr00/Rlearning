@@ -1,0 +1,12 @@
+Function :
+  deine -> set of statements to perform a task , r has in-built function and user can create their own functions
+
+  covered topics :
+    -> stucture of it.
+    -> built -in function
+    -> some example of it
+    -> function and flow controls
+    -> factors 
+    -> regular expression
+    -> time stamp
+

@@ -1,0 +1,19 @@
+feature scalling:
+  where you transform the feature magnitude to o to 1, so after you compared  those values easily.
+
+type of doing that:
+  standardization :
+    ->use when the data is normal distributed,when algorithum involes ecludian distance.
+
+    ->some of dl tequnices like gradient decent find the best minimum point of parabola so basically you have to performe standardization to retrive minimum point scale down the value
+
+  ->imp: mean=0 and sd= 1
+  
+  Normalization :
+  -> when data is scekwed and perform on dl algorithum like cnn & ann casue when image is lager pixel we have to scalling to minimum so normalization work here.
+  
+  
+
+    
+
+

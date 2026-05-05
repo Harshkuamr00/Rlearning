@@ -1,0 +1,5 @@
+Api : allow u to get data from a remote server through urls.
+
+  processs:
+    1. send request (GET) to API URL
+    2. server responds with data usually in JSON format

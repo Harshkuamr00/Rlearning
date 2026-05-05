@@ -1,0 +1,7 @@
+"Task","Code Example"
+"Create a factor","factor(c(""A"", ""B"", ""A""))"
+"Specify levels","factor(vector, levels = c(""A"", ""B""))"
+"Create ordered factor","factor(vector, ordered = TRUE)"
+"Rename levels","levels(factor) <- c(""X"", ""Y"")"
+"Convert to character","as.character(factor)"
+"Convert to numeric","as.numeric(as.character(factor))"

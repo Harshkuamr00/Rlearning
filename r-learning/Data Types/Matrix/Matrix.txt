@@ -1,0 +1,9 @@
+Matrix : it is collection of data elements arranged in 2d retangular layout
+  ----- we use matrix() function to create a martix
+  
+  covered topic:-
+-defination
+-arrage formate
+-binding
+-assign
+

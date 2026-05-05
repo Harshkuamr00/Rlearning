@@ -1,0 +1,2 @@
+"headline <- headlines","date <- as.character(Sys.Date())","stringAsFactors <- FALSE"
+NA,"2025-11-11",FALSE

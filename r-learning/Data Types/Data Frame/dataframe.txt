@@ -1,0 +1,7 @@
+dataframe : used to store data in the form of table
+......... we use data.frame() function to create a data frame
+
+note : same column have same data type 
+
+covered topic :
+-

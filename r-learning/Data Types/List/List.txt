@@ -1,0 +1,12 @@
+List: It is a genric vector that vector that can contain object of different types
+  --- we use the list() function to creatte a data frame
+
+  list is have capabilty stores to idependent class object 
+cover the following topics :-
+-defination
+-check
+-assign
+-assign with other method
+-print function
+-adding to list
+
