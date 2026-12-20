@@ -29,3 +29,5 @@ print(data)
 
 model <- lm(income ~ gender + education, data = data)
 summary(model)
+
+?lm

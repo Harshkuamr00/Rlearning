@@ -1,0 +1,122 @@
+---
+title: "dplyr practice exercises"
+author: "Harsh Kumar"
+output: pdf_document
+date: "2026-08-09"
+---
+
+## Here We Practicing all operation related to dplyr library
+below is the installation of it
+
+
+```{r installation}
+#install.packages("dplyr")
+library(dplyr)
+#install.packages("ggplot")
+library(ggplot2)
+#install.packages("kableExtra")
+
+library(kableExtra)
+library(datasets)
+
+df<-datasets::mtcars
+
+
+```
+
+## Fitering cars
+filter car with `mpg >20` and `cyl == 6`
+
+### code
+
+```{r}
+colnames(df)
+consumer_need<-df %>% 
+  filter(mpg > 20 , cyl ==6)
+
+head(consumer_need)
+```
+
+### Output Table
+```{r exercie1-table, echo=FALSE}
+kable(consumer_need, caption ="filtered cars (mpg>20 and cyl == 6)")
+```
+
+### Graphs : Distribution of MPG
+``` {r exerice1-graph ,echo=FALSE}
+ggplot(consumer_need, aes(x=mpg)) +
+  geom_histogram(bins =10, fill="green",color="black")+
+  labs(title = "Distribution of MPG for consumer needs",x="MPG",y="frequency")+
+  theme_minimal()
+```
+
+## Selecting Columns with adding
+we suppose to follow up requriedments of conumser where is demanding `km_per_liter`
+
+### code
+```{r}
+consumer_need1 <- consumer_need %>% 
+  select(mpg,hp,wt) %>% 
+  mutate(km_per_liter = mpg * 0.425)
+head(consumer_need)
+```
+
+### Output Table
+```{r exercies2-table,echo=FALSE}
+kable(consumer_need1,caption = "selected column with adding customize column")
+```
+
+### Graph : Relationship between MPG and HP
+```{r exercise2-graph, echo=F}
+ggplot(consumer_need1,aes(x=mpg,y=hp))+
+  geom_point(color ="red")+
+  labs(title = "MPG vs HP. Horsepower",x="MPG",y="Horsepower")+
+  theme_minimal()
+```
+
+## Sumerize and grouping
+here is the demand of a consumer rise that he want kmpl by each cylinder of car
+### code 
+```{r}
+avg_kmpl_cyl<-mtcars %>% 
+  mutate(kmpl =mpg * 0.425) %>% 
+  group_by(cyl) %>% 
+  summarise(avg_kmpl = mean(kmpl))
+```
+
+### Table
+```{r exercise3-table, echo=F}
+kable(avg_kmpl_cyl,caption="Average KMPL by Clyinder Count")
+```
+
+### Graph : Histogramic representation
+```{r exercise3-graph, echo=F}
+ggplot(avg_kmpl_cyl, aes(x=factor(cyl),y=avg_kmpl,fill = factor(cyl))) +
+  geom_bar(stat = "identity") +
+  labs(title="Historgram of average kmpl by Cylinder")+
+  theme_minimal()
+```
+
+## Sorting : Top 6 cars by Horsepower
+### code
+```{r code}
+sorted_cars<- mtcars %>% 
+  arrange(desc(hp))
+```
+
+### Table
+```{r exercise4-table,echo=F}
+kable(sorted_cars, caption = "Sorted by Horsepower")
+```
+
+### Graph : Top 6 Cars by Horsepower
+### Graph : Top 6 Cars by Horsepower
+```{r graph4, echo=F}
+# Save the top 6 subset to its own variable first to ensure exact matching
+top_6_cars <- head(sorted_cars, 6)
+
+ggplot(top_6_cars, aes(x=reorder(rownames(top_6_cars), hp), y=hp)) +
+  geom_bar(stat = "identity", fill="purple") +
+  labs(title = "Top 6 cars by Horsepower", x="Car Model", y="Horsepower") +
+  theme_minimal()
+```

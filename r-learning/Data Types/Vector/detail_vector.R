@@ -7,6 +7,7 @@ name=c("mon","tue","wed","thrus","fri","sat")
 o+5
 
 newo=c(5,10)
+newo
 ## addition vector
 o+newo
 
@@ -14,7 +15,7 @@ o+newo
 
 firsto=o[1:2]
 l=length(firsto)
-
+l
 v1=o[(l-1):1]
 v2=o[(l-2):1]
 

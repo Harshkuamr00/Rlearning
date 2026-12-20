@@ -2,7 +2,7 @@ m=matrix(1:10,ncol = 2,nrow = 5)
 
 # you arrange by helping function
 y=matrix(1:12,ncol = 6,byro=T)
-
+y
 ## rbind and cbind functions of matrix
 a=cbind(1:3,4:6)
 View(a)
@@ -12,7 +12,7 @@ View(b)
 
 # adding elementt in matrix
 n=cbind(a,10:12)
-view(n)
+View(n)
 
 ## naming to col and row
 z=matrix(1:10,byrow = T,nrow=5)
@@ -26,6 +26,7 @@ u=list(c("r1","r2","r3","r4","r5"),c("c1","c2"))
 
 ## letters 
 t=matrix(letters[1:10],nrow=5)
+t
 cbind(t,z)
 
 
@@ -115,8 +116,9 @@ calculate_percentage=function(overall_score_each,max_total)
 percentage_std=calculate_percentage(overall_score_each,max_total)
 
 ### we are trying result in data frame
-passing_status=student[1,]>40
+passing_status=percentage_std>40
 passing_status
+
 
 result=data.frame(Total=overall_score_each,Outof=max_total,Percentage=percentage_std,Status=passing_status)
 print(result)
